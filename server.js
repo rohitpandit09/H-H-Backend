@@ -1,11 +1,11 @@
 const express = require('express');
 const cors = require('cors');
 require('dotenv').config();
-const authRoutes = require('./routes/authRoutes');
-const monumentRoutes = require('./routes/monumentRoutes');
-const translationRoutes = require('./routes/translationRoutes');
-const expertRoutes = require('./routes/expertRoutes');
-const eventRoutes = require('./routes/eventRoutes');
+const authRoutes = require('./src/routes/authRoutes');
+const monumentRoutes = require('./src/routes/monumentRoutes');
+const translationRoutes = require('./src/routes/translationRoutes');
+const expertRoutes = require('./src/routes/expertRoutes');
+const eventRoutes = require('./src/routes/eventRoutes');
 
 const connectDB = require('./config/db');
 
