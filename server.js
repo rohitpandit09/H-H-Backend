@@ -7,7 +7,7 @@ const translationRoutes = require('./src/routes/translationRoutes');
 const expertRoutes = require('./src/routes/expertRoutes');
 const eventRoutes = require('./src/routes/eventRoutes');
 
-const connectDB = require('./config/db');
+const connectDB = require('./src/config/db');
 
 const app = express();
 
